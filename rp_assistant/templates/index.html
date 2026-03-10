@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Research Paper Assistant</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>Research Paper Assistant</h1>
+
+<div class="upload-box">
+<input type="file" id="pdfFile">
+<button onclick="uploadPDF()">Upload Paper</button>
+
+<div class="progress-container">
+<progress id="uploadProgress" value="0" max="100"></progress>
+<span id="progressText">0%</span>
+</div>
+
+</div>
+
+<div class="chat-box" id="chatBox"></div>
+
+<div class="input-box">
+<input type="text" id="questionInput" placeholder="Ask a question about the paper">
+<button onclick="askQuestion()">Send</button>
+</div>
+
+</div>
+
+<script src="/static/script.js"></script>
+
+</body>
+</html>

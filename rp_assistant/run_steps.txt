@@ -1,0 +1,10 @@
+You need local Ollama
+you need to pull llama3 [ollama pull llama3]
+
+uvicorn app.main:app --reload
+
+http://127.0.0.1:8000
+
+docker build -t research-assistant .
+docker run -p 8000:8000 research-assistant
+http://localhost:8000/
